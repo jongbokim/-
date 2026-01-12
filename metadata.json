@@ -1,0 +1,5 @@
+{
+  "name": "MBTI Omni-Chat",
+  "description": "A psychological chatbot that generates responses from all 16 MBTI personality perspectives simultaneously based on your question.",
+  "requestFramePermissions": []
+}
